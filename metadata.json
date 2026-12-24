@@ -1,0 +1,6 @@
+{
+  "name": "SMART FLOOD GUARD",
+  "description": "Présentation interactive 3D de SMART FLOOD GUARD, système intelligent de détection et d'alerte contre les inondations. Projet de technologie — Hancha Yassine, 1S9, LPA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
